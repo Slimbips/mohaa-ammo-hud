@@ -49,6 +49,10 @@ Build **x86** `cgame.dll`. Close the game before overwriting the DLL.
 
 Clip = `STAT_CLIPAMMO` when `STAT_MAXCLIPAMMO` > 0, else total ammo. Reserve = leftover ammo. Digits are left-aligned `32×64` sprites (`textures/hud/ammo_digit_*`).
 
+## Spectator
+
+The ammo panel is hidden in spectator (including follow). That is a **client** change in `cl_ui.cpp`, not cgame — see `src/cl_ui_ammo_spectator.md`. Rebuild `openmohaa.exe` (and ship `renderer_opengl1.dll` if the client loads the renderer as a DLL).
+
 ## Silhouettes
 
 Source PNGs live in `textures/weapon/`. Regenerating HUD textures:
